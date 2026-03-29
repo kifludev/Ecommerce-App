@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Red T-Shirt", "price": 25, "image": "red.jpg" },
+  { "id": 2, "name": "Blue Jeans", "price": 40, "image": "blue.jpg" },
+  { "id": 3, "name": "Sneakers", "price": 60, "image": "sneaker.jpg" },
+  { "id": 4, "name": "Backpack", "price": 35, "image": "backpack.jpg" }
+]
