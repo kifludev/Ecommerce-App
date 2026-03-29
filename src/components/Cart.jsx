@@ -5,6 +5,7 @@ export function Cart({ cartItems, removeFromCart }) {
     <div className="bg-white p-4 shadow rounded max-w-4xl mx-auto">
       <div className="flex flex-col sm:flex-row justify-between mb-4 gap-2">
         <h2 className="font-bold text-xl">Cart</h2>
+        <h2 className="text-center">price</h2>
         <span className="font-semibold">Total: ${total}</span>
       </div>
 
@@ -18,7 +19,7 @@ export function Cart({ cartItems, removeFromCart }) {
           >
             <div className="flex justify-between w-full sm:w-auto">
               <span>{item.name}</span>
-              <span>${item.price}</span>
+              <span className="ml-85">${item.price}</span>
             </div>
 
             <button
