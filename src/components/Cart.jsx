@@ -3,10 +3,11 @@ export function Cart({ cartItems, removeFromCart }) {
 
   return (
     <div className="bg-white p-4 shadow rounded max-w-4xl mx-auto">
-      <div className="flex flex-col sm:flex-row justify-between mb-4 gap-2">
-        <h2 className="font-bold text-xl">Cart</h2>
-        <h2 className="text-center">price</h2>
-        <span className="font-semibold">Total: ${total}</span>
+      {/* Headers always visible */}
+      <div className="grid grid-cols-3 gap-2 font-bold border-b pb-2 mb-2 text-sm sm:text-base">
+        <span>Product</span>
+        <span className="text-center">Price</span>
+        <span className="text-right">Action</span>
       </div>
 
       {cartItems.length === 0 ? (
@@ -15,22 +16,27 @@ export function Cart({ cartItems, removeFromCart }) {
         cartItems.map((item, i) => (
           <div
             key={i}
-            className="flex flex-col sm:flex-row sm:justify-between sm:items-center border-b py-2 gap-2"
+            className="grid grid-cols-3 gap-2 items-center border-b py-2 text-sm sm:text-base"
           >
-            <div className="flex justify-between w-full sm:w-auto">
-              <span>{item.name}</span>
-              <span className="ml-85">${item.price}</span>
-            </div>
+            {/* Product Name */}
+            <span className="truncate">{item.name}</span>
 
+            {/* Price */}
+            <span className="text-center">${item.price}</span>
+
+            {/* Remove button */}
             <button
               onClick={() => removeFromCart(i)}
-              className="bg-red-500 text-white px-3 py-1 rounded w-full sm:w-auto"
+              className="bg-red-500 text-white px-3 py-1 rounded justify-self-end"
             >
               Remove
             </button>
           </div>
         ))
       )}
+
+      {/* Total */}
+      <div className="mt-4 font-bold text-right">Total: ${total}</div>
     </div>
   );
 }
