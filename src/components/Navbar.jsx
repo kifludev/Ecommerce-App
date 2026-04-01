@@ -4,7 +4,7 @@ import { ShoppingCartIcon } from "@heroicons/react/24/outline";
 export function Navbar({ cartCount }) {
   return (
     <nav className="bg-blue-600 text-white p-4 flex justify-between">
-      <Link to="/" className="font-bold text-xl">
+      <Link to="/Ecommerce-App" className="font-bold text-xl">
         ShopEase
       </Link>
 
