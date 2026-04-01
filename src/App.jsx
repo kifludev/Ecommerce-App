@@ -21,19 +21,22 @@ export function App() {
     setCartItems((prev) => [...prev, product]);
   };
 
-
-
   const removeFromCart = (index) => {
-  setCartItems((prev) => prev.filter((_, i) => i !== index));
-};
+    setCartItems((prev) => prev.filter((_, i) => i !== index));
+  };
 
   return (
     <BrowserRouter>
       <Navbar cartCount={cartItems.length} />
 
       <Routes>
-        <Route path="/" element={<Home addToCart={addToCart} />} />
-        <Route path="/cart" element={<CartPage cartItems={cartItems}   removeFromCart={removeFromCart} />} />
+        <Route path="/Ecommerce-App" element={<Home addToCart={addToCart} />} />
+        <Route
+          path="/cart"
+          element={
+            <CartPage cartItems={cartItems} removeFromCart={removeFromCart} />
+          }
+        />
       </Routes>
 
       <Footer />
